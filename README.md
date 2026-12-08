@@ -16,4 +16,4 @@ Open a [feature request](../../issues/new/choose) and describe what you're tryin
 
 ## Getting Scroll Capture
 
-- [Chrome Web Store](https://chromewebstore.google.com/detail/scroll-capture/…)
+- [Chrome Web Store](https://chromewebstore.google.com/detail/scroll-capture/egmhoeaacclmanaimofoooiamhpkimkk)
