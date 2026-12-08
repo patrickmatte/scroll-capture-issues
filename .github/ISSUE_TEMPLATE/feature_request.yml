@@ -2,37 +2,17 @@ name: Feature request
 description: An idea for something new in Scroll Capture, or a way to make it better.
 labels: ["enhancement"]
 body:
-  - type: markdown
-    attributes:
-      value: |
-        Thanks for the idea! Please search the [existing issues](https://github.com/patrickmatte/scroll-capture-issues/issues) first, someone may have suggested it already. If so, add a 👍 to it.
-
-  - type: textarea
-    id: goal
-    attributes:
-      label: What are you trying to do?
-      description: The video or the result you're after, and what makes it hard today.
-      placeholder: I record portfolio videos of long pages and want the scroll to slow down on each project.
-    validations:
-      required: true
-
   - type: textarea
     id: idea
     attributes:
-      label: What would help?
-      description: How you imagine it could work in Scroll Capture.
-      placeholder: A way to add pauses inside a Scroll action, at chosen positions.
+      label: What would you like?
+      description: What you're trying to do, and how Scroll Capture could help.
+      placeholder: I record portfolio videos of long pages and would like the scroll to slow down on each project.
     validations:
       required: true
 
   - type: textarea
-    id: alternatives
-    attributes:
-      label: How do you do it now?
-      description: Any workaround you use today, if there's one.
-
-  - type: textarea
-    id: attachments
+    id: examples
     attributes:
       label: Examples
       description: Links, screenshots or videos that show what you mean.

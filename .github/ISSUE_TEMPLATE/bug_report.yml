@@ -5,51 +5,16 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time to report a bug! Please search the [existing issues](https://github.com/patrickmatte/scroll-capture-issues/issues) first, it may already be reported.
-
-        Issues are public: don't include passwords, private links or personal information.
+        Thanks for reporting a bug! Issues are public: don't include passwords or personal information.
 
   - type: textarea
     id: description
     attributes:
       label: What happened?
-      description: A short description of the problem.
-      placeholder: When I play my scenario, the scroll stops halfway down the page.
-    validations:
-      required: true
-
-  - type: textarea
-    id: steps
-    attributes:
-      label: Steps to reproduce
-      description: What you did, step by step, so the problem can be seen again.
+      description: What you did, what you expected, and what happened instead.
       placeholder: |
-        1. Open Scroll Capture on https://example.com
-        2. Add a Scroll action to the bottom of the page
-        3. Press Play
-    validations:
-      required: true
-
-  - type: textarea
-    id: expected
-    attributes:
-      label: What did you expect?
-      placeholder: The page scrolls all the way to the bottom.
-    validations:
-      required: true
-
-  - type: dropdown
-    id: feature
-    attributes:
-      label: Which part of Scroll Capture?
-      options:
-        - Playing actions
-        - Recording a video
-        - Capturing an image
-        - Recording actions
-        - Editing the scenario
-        - Settings
-        - Other
+        I added a Scroll action to the bottom of the page and pressed Play.
+        The page should scroll to the bottom, but it stops halfway.
     validations:
       required: true
 
@@ -57,60 +22,18 @@ body:
     id: website
     attributes:
       label: Website
-      description: The page where it happens, if it's public. Many problems only happen on some sites.
+      description: The page where it happens, if it's public.
       placeholder: https://example.com
 
   - type: input
-    id: extension-version
+    id: versions
     attributes:
-      label: Scroll Capture version
-      description: Shown in the panel's Info section.
-      placeholder: "0.6.4"
-    validations:
-      required: true
-
-  - type: dropdown
-    id: browser
-    attributes:
-      label: Browser
-      options:
-        - Chrome
-        - Edge
-        - Brave
-        - Opera
-        - Arc
-        - Other
-    validations:
-      required: true
-
-  - type: input
-    id: browser-version
-    attributes:
-      label: Browser version
-      description: In Chrome, it's in the menu under Help > About Google Chrome.
-      placeholder: "143.0.7499.40"
-
-  - type: dropdown
-    id: os
-    attributes:
-      label: Operating system
-      options:
-        - macOS
-        - Windows
-        - Linux
-        - ChromeOS
-        - Other
+      label: Versions
+      description: Scroll Capture (shown in the panel's Info section) and your browser.
+      placeholder: Scroll Capture 0.6.4, Chrome 143
 
   - type: textarea
     id: attachments
     attributes:
-      label: Screenshots, videos or exported actions
-      description: Drag files here. A short video of the problem, or your scenario exported from the panel (Export Actions), helps a lot.
-
-  - type: checkboxes
-    id: checks
-    attributes:
-      label: Before submitting
-      options:
-        - label: I searched the existing issues and this hasn't been reported yet.
-          required: true
+      label: Screenshots or videos
+      description: Drag files here, they help a lot.
